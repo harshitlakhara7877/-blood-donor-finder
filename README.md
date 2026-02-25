@@ -1,16 +1,97 @@
-# React + Vite
+# BloodDonorFinder
+React term III -project 1
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+# 🩸 Community Blood Donor Finder
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+A React (Vite) based web application that helps users search and request blood donors efficiently.
 
-## React Compiler
+This project was built as part of a class assignment to demonstrate React fundamentals including state management, API integration, filtering, conditional rendering, and UI states.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🚀 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### ✅ Core Features
+- Fetch donor data from mock API
+- Map users → donors
+- Display donor cards with:
+  - Name
+  - Blood Group
+  - City
+  - Availability
+- "Request Help" button (changes to "Request Sent ✅")
+- Show total available donors count
+
+### 🎯 Filtering & Search
+- Filter donors by blood group
+- Search donors by city (Bonus Feature)
+
+### 🔄 Sorting (Bonus Feature)
+- Sort donors by availability
+- Toggle button to show available donors first
+
+### 🖥 UI States Implemented
+- Loading spinner while fetching API data
+- "No donors found" message when filter returns empty results
+
+---
+
+## 🛠 Tech Stack
+
+- React (Vite)
+- JavaScript (ES6)
+- CSS
+- JSONPlaceholder Mock API
+
+---
+
+## 🔗 API Used
+
+Mock API:
+
+https://jsonplaceholder.typicode.com/users
+
+Users are mapped to donor objects and static blood groups are added locally.
+
+---
+
+## 📂 Project Structure
+src/
+├── main.jsx
+├── App.jsx
+├── components/
+│ ├── DonorCard.jsx
+│ └── FilterBar.jsx
+└── index.css 
+
+---
+
+## 🧠 Concepts Used
+
+- useState (UI + data state management)
+- useEffect (API calls on mount)
+- Derived state (filteredDonors)
+- Conditional rendering
+- Array map() for rendering lists
+- Proper keys in list rendering
+- Toggle interaction
+- Sorting using JavaScript sort()
+- Spread operator for immutability
+
+---
+
+## 🎓 Learning Outcomes
+
+- Filtering and derived state
+- Conditional rendering in React
+- Managing multiple UI states
+- Handling user interaction
+- Working with mock APIs
+- Component-based architecture
+
+---
+
+## ✨ Author
+Built as part of React learning project.
+By Harshit
